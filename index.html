@@ -1,490 +1,157 @@
-
-
-<!DOCTYPE html>
-<html lang="zh-CN" >
-
-
-
+<!doctype html>
+<html lang="zh-CN">
 <head>
-  <meta charset="UTF-8">
-
-  <link rel="apple-touch-icon" sizes="76x76" href="/img/hui.png">
-  <link rel="icon" href="/img/hui.png">
-  
-
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, shrink-to-fit=no">
-  <meta http-equiv="x-ua-compatible" content="ie=edge">
-  
-  <meta name="theme-color" content="#2f4154">
-  <meta name="author" content="JR.HU">
-  <meta name="keywords" content="">
-  
-    <meta name="description" content="RECORD LEARN  PROGRESS">
-<meta property="og:type" content="website">
-<meta property="og:title" content="CHARMMY">
-<meta property="og:url" content="https://jrhu0048.github.io/index.html">
-<meta property="og:site_name" content="CHARMMY">
-<meta property="og:description" content="RECORD LEARN  PROGRESS">
-<meta property="og:locale" content="zh_CN">
-<meta property="article:author" content="JR.HU">
-<meta name="twitter:card" content="summary_large_image">
-  
-  
-    <meta name="referrer" content="no-referrer-when-downgrade">
-  
-  
-  <title>CHARMMY</title>
-
-  <link  rel="stylesheet" href="https://lib.baomitu.com/twitter-bootstrap/4.6.1/css/bootstrap.min.css" />
-
-
-
-
-
-<!-- 主题依赖的图标库，不要自行修改 -->
-<!-- Do not modify the link that theme dependent icons -->
-
-<link rel="stylesheet" href="//at.alicdn.com/t/c/font_1749284_5i9bdhy70f8.css">
-
-
-
-<link rel="stylesheet" href="//at.alicdn.com/t/c/font_1736178_k526ubmyhba.css">
-
-
-<link  rel="stylesheet" href="/css/main.css" />
-
-
-  <link id="highlight-css" rel="stylesheet" href="/css/highlight.css" />
-  
-
-
-
-  
-<link rel="stylesheet" href="/css/scrollAnimation.css">
-<link rel="stylesheet" href="/css/textcolcor.css">
-<link rel="stylesheet" href="/css/cloudedGlass.css">
-
-
-
-  <script id="fluid-configs">
-    var Fluid = window.Fluid || {};
-    Fluid.ctx = Object.assign({}, Fluid.ctx)
-    var CONFIG = {"hostname":"jrhu0048.github.io","root":"/","version":"1.9.8","typing":{"enable":true,"typeSpeed":60,"cursorChar":"⭐","loop":true,"scope":[]},"anchorjs":{"enable":true,"element":"h1,h2,h3,h4,h5,h6","placement":"left","visible":"hover","icon":"❡"},"progressbar":{"enable":true,"height_px":3,"color":"#29d","options":{"showSpinner":false,"trickleSpeed":100}},"code_language":{"enable":true,"default":"TEXT"},"copy_btn":true,"image_caption":{"enable":true},"image_zoom":{"enable":true,"img_url_replace":["",""]},"toc":{"enable":true,"placement":"right","headingSelector":"h1,h2,h3,h4,h5,h6","collapseDepth":0},"lazyload":{"enable":true,"loading_img":"/img/loading.gif","onlypost":false,"offset_factor":2},"web_analytics":{"enable":false,"follow_dnt":true,"baidu":null,"google":{"measurement_id":null},"tencent":{"sid":null,"cid":null},"leancloud":{"app_id":null,"app_key":null,"server_url":null,"path":"window.location.pathname","ignore_local":false},"umami":{"src":null,"website_id":null,"domains":null,"start_time":"2023-01-01T00:00:00.000Z","token":null,"api_server":null}},"search_path":"/search.xml","include_content_in_search":true};
-
-    if (CONFIG.web_analytics.follow_dnt) {
-      var dntVal = navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack;
-      Fluid.ctx.dnt = dntVal && (dntVal.startsWith('1') || dntVal.startsWith('yes') || dntVal.startsWith('on'));
-    }
-  </script>
-  <script  src="/js/utils.js" ></script>
-  <script  src="/js/color-schema.js" ></script>
-  
-
-
-  
-<meta name="generator" content="Hexo 7.1.1"></head>
-
-
-<body><!-- hexo injector body_begin start --><div id="web_bg"></div><!-- hexo injector body_begin end -->
-  
-
-  <header>
-    
-
-<div class="header-inner" style="height: 100vh;">
-  <nav id="navbar" class="navbar fixed-top  navbar-expand-lg navbar-dark scrolling-navbar">
-  <div class="container">
-    <a class="navbar-brand" href="/">
-      <!-- <strong>CHARMMY</strong> -->
-       <!-- 修改如下： -->
-      <strong class="navbar-title">CHARMMY</strong>
-    </a>
-
-    <button id="navbar-toggler-btn" class="navbar-toggler" type="button" data-toggle="collapse"
-            data-target="#navbarSupportedContent"
-            aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-      <div class="animated-icon"><span></span><span></span><span></span></div>
-    </button>
-
-    <!-- Collapsible content -->
-    <div class="collapse navbar-collapse" id="navbarSupportedContent">
-      <ul class="navbar-nav ml-auto text-center">
-        
-          
-          
-          
-          
-            <li class="nav-item">
-              <a class="nav-link" href="/" target="_self">
-                <i class="iconfont icon-home-fill"></i>
-                <span>首页</span>
-              </a>
-            </li>
-          
-        
-          
-          
-          
-          
-            <li class="nav-item">
-              <a class="nav-link" href="/archives/" target="_self">
-                <i class="iconfont icon-archive-fill"></i>
-                <span>归档</span>
-              </a>
-            </li>
-          
-        
-          
-          
-          
-          
-            <li class="nav-item">
-              <a class="nav-link" href="/categories/" target="_self">
-                <i class="iconfont icon-category-fill"></i>
-                <span>分类</span>
-              </a>
-            </li>
-          
-        
-          
-          
-          
-          
-            <li class="nav-item">
-              <a class="nav-link" href="/tags/" target="_self">
-                <i class="iconfont icon-tags-fill"></i>
-                <span>标签</span>
-              </a>
-            </li>
-          
-        
-          
-          
-          
-          
-            <li class="nav-item">
-              <a class="nav-link" href="/about/" target="_self">
-                <i class="iconfont icon-user-fill"></i>
-                <span>关于</span>
-              </a>
-            </li>
-          
-        
-        
-          <li class="nav-item" id="search-btn">
-            <a class="nav-link" target="_self" href="javascript:;" data-toggle="modal" data-target="#modalSearch" aria-label="Search">
-              <i class="iconfont icon-search"></i>
-            </a>
-          </li>
-          
-        
-        
-      </ul>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>胡言涵 · Yanhan Hu</title>
+  <meta name="author" content="胡言涵">
+  <meta name="description" content="胡言涵，东南大学软件学院软件工程硕士研究生。研究方向包括医学图像分析、联邦学习与低光视频增强。">
+  <link rel="canonical" href="https://jrhu0048.github.io/">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="胡言涵 · Yanhan Hu">
+  <meta property="og:description" content="胡言涵，东南大学软件学院软件工程硕士研究生。研究方向包括医学图像分析、联邦学习与低光视频增强。">
+  <meta property="og:url" content="https://jrhu0048.github.io/">
+  <meta property="og:image" content="https://jrhu0048.github.io/img/hui.png">
+  <link rel="icon" type="image/png" href="/img/hui.png">
+  <link rel="stylesheet" href="/css/profile.css">
+</head>
+<body>
+<main class="profile" aria-labelledby="profile-name">
+  <div class="profile-heading">
+    <div>
+      <h1 id="profile-name">胡言涵 <span lang="en">Yanhan Hu</span></h1>
+      <p class="affiliation">东南大学软件学院 · 软件工程硕士研究生</p>
     </div>
+    <img class="profile-portrait" src="/img/hui.png" alt="" width="100" height="100">
   </div>
-</nav>
-
-  
-
-<div id="banner" class="banner" parallax=true
-     style="background: url('/img/hei.jpg') no-repeat center center; background-size: cover;">
-  <div class="full-bg-img">
-    <div class="mask flex-center" style="background-color: rgba(0, 0, 0, 0.3)">
-      <div class="banner-text text-center fade-in-up">
-        <div class="h2">
-          
-            <span id="subtitle" data-typed-text="RECORD LEARN PROGRESS"></span>
-          
-        </div>
-
-        
-      </div>
-
-      
-        <div class="scroll-down-bar">
-          <i class="iconfont icon-arrowdown"></i>
-        </div>
-      
-    </div>
-
-    
-      <div style="height:500px" id="bubbles"></div>
-      <script>
-        circleMagic();
-        function circleMagic(options) {
-            let width;
-            let height;
-            let canvas;
-            let ctx;
-            let animateHeader = true;
-            const circles = [];
-    
-            const settings = options || {
-                color: 'rgba(255,255,255,.3)',
-                radius: 10,
-                density: 0.1,
-                clearOffset: 0.7
-            }
-    
-            const container = document.getElementById('bubbles');
-            initContainer();
-            addListeners();
-    
-            function initContainer() {
-                width = container.offsetWidth;
-                height = container.offsetHeight - 120;
-    
-                initCanvas();
-                canvas = document.getElementById('homeTopCanvas');
-                canvas.width = width;
-                canvas.height = height;
-                canvas.style.position = 'absolute';
-                canvas.style.left = '0';
-                canvas.style.bottom = '0';
-                ctx = canvas.getContext('2d');
-    
-                for (let x = 0; x < width * settings.density; x++) {
-                    const c = new Circle();
-                    circles.push(c);
-                }
-                animate();
-            }
-    
-            function initCanvas() {
-                const canvasElement = document.createElement('canvas');
-                canvasElement.id = 'homeTopCanvas';
-                canvasElement.style.pointerEvents = 'none';
-                container.appendChild(canvasElement);
-                canvasElement.parentElement.style.overflow = 'hidden';
-            }
-    
-            function addListeners() {
-                window.addEventListener('scroll', scrollCheck, false);
-                window.addEventListener('resize', resize, false);
-            }
-    
-            function scrollCheck() {
-                if (document.body.scrollTop > height) {
-                    animateHeader = false;
-                } else {
-                    animateHeader = true;
-                }
-            }
-    
-            function resize() {
-                width = container.clientWidth;
-                height = container.clientHeight;
-                container.height = height + 'px';
-                canvas.width = width;
-                canvas.height = height;
-            }
-    
-            function animate() {
-                if (animateHeader) {
-                    ctx.clearRect(0, 0, width, height);
-                    for (const i in circles) {
-                        circles[i].draw();
-                    }
-                }
-                requestAnimationFrame(animate);
-            }
-    
-            function randomColor() {
-                const r = Math.floor(Math.random() * 255);
-                const g = Math.floor(Math.random() * 255);
-                const b = Math.floor(Math.random() * 255);
-                const alpha = Math.random().toPrecision(2);
-                return 'rgba(' + r + ', ' + g + ', ' + b + ', ' + alpha + ')';
-            }
-    
-            function Circle() {
-                const that = this;
-                (function () {
-                    that.pos = {};
-                    init();
-                })();
-                function init() {
-                    that.pos.x = Math.random() * width;
-                    that.pos.y = height + Math.random() * 100;
-                    that.alpha = 0.1 + Math.random() * settings.clearOffset;
-                    that.scale = 0.1 + Math.random() * 0.3;
-                    that.speed = Math.random();
-                    if (settings.color === 'random') {
-                        that.color = randomColor();
-                    } else {
-                        that.color = settings.color;
-                    }
-                }
-                this.draw = function () {
-                    if (that.alpha <= 0) {
-                        init();
-                    }
-                    that.pos.y -= that.speed;
-                    that.alpha -= 0.0005;
-                    ctx.beginPath();
-                    ctx.arc(
-                        that.pos.x,
-                        that.pos.y,
-                        that.scale * settings.radius,
-                        0,
-                        2 * Math.PI,
-                        false
-                    );
-                    ctx.fillStyle = that.color;
-                    ctx.fill();
-                    ctx.closePath();
-                }
-            }
-        }
-      </script>
-    
-    
-  </div>
+  <div class="profile-bio"><p>我研究医学图像分析与联邦学习，关注多家医院如何在保护患者隐私的前提下协同训练眼底分析模型。我也参与低光视频增强研究，探索如何在缺少辅助传感器时恢复暗处细节。</p>
 </div>
+  <address class="profile-links">
+    <a href="mailto:yanhanhu2419@163.com">yanhanhu2419@163.com</a>
+    <a target="_blank" rel="noopener" href="https://scholar.google.com/citations?user=zHHytbYAAAAJ&amp;hl=zh-CN">Google Scholar <span aria-hidden="true">↗</span></a>
+    <a target="_blank" rel="noopener" href="https://github.com/JRHU0048">GitHub <span aria-hidden="true">↗</span></a>
+  </address>
 
-</div>
-
-  </header>
-
-  <main>
-    
-      <div class="container nopadding-x-md">
-        <div id="board"
-          style="margin-top: 0">
-          
-          <div class="container">
-            <div class="row">
-              <div class="col-12 col-md-10 m-auto">
-                
-
-
-  <p class="text-center text-muted my-4">暂无文章</p>
-
-
-
-
-
-
-              </div>
-            </div>
+  <section id="papers">
+    <h2>代表论文</h2>
+    <ol class="papers">
+      
+        <li>
+          <div class="row-heading paper-meta" lang="en">
+            <span>IEEE Internet of Things Journal</span>
+            <span>2026</span>
           </div>
-        </div>
-      </div>
-    
-
-    
-      <a id="scroll-top-button" aria-label="TOP" href="#" role="button">
-        <i class="iconfont icon-arrowup" aria-hidden="true"></i>
-      </a>
-    
-
-    
-      <div class="modal fade" id="modalSearch" tabindex="-1" role="dialog" aria-labelledby="ModalLabel"
-     aria-hidden="true">
-  <div class="modal-dialog modal-dialog-scrollable modal-lg" role="document">
-    <div class="modal-content">
-      <div class="modal-header text-center">
-        <h4 class="modal-title w-100 font-weight-bold">搜索</h4>
-        <button type="button" id="local-search-close" class="close" data-dismiss="modal" aria-label="Close">
-          <span aria-hidden="true">&times;</span>
-        </button>
-      </div>
-      <div class="modal-body mx-3">
-        <div class="md-form mb-5">
-          <input type="text" id="local-search-input" class="form-control validate">
-          <label data-error="x" data-success="v" for="local-search-input">关键词</label>
-        </div>
-        <div class="list-group" id="local-search-result"></div>
-      </div>
-    </div>
-  </div>
-</div>
-
-    
-
-    
-  </main>
-
-  <footer>
-    <div class="footer-inner">
-  
-    <div class="footer-content">
-       <a href="https://hexo.io" target="_blank" rel="nofollow noopener"><span>Hexo</span></a> <i class="iconfont icon-love"></i> <a href="https://github.com/fluid-dev/hexo-theme-fluid" target="_blank" rel="nofollow noopener"><span>Fluid</span></a>
-<script async src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script> <span><br></span>	
-<span>总访客&nbsp<span id="busuanzi_value_site_uv"></span>&nbsp人 &nbsp</span> <span>访问总量&nbsp<span id="busuanzi_value_site_pv"></span>&nbsp次</span> </div> 
-    </div>
-  
-  
-  
-</div>
-
-  </footer>
-
-  <!-- Scripts -->
-  
-  <script  src="https://lib.baomitu.com/nprogress/0.2.0/nprogress.min.js" ></script>
-  <link  rel="stylesheet" href="https://lib.baomitu.com/nprogress/0.2.0/nprogress.min.css" />
-
-  <script>
-    NProgress.configure({"showSpinner":false,"trickleSpeed":100})
-    NProgress.start()
-    window.addEventListener('load', function() {
-      NProgress.done();
-    })
-  </script>
-
-
-<script  src="https://lib.baomitu.com/jquery/3.6.4/jquery.min.js" ></script>
-<script  src="https://lib.baomitu.com/twitter-bootstrap/4.6.1/js/bootstrap.min.js" ></script>
-<script  src="/js/events.js" ></script>
-<script  src="/js/plugins.js" ></script>
-
-
-  <script  src="https://lib.baomitu.com/typed.js/2.0.12/typed.min.js" ></script>
-  <script>
-    (function (window, document) {
-      var typing = Fluid.plugins.typing;
-      var subtitle = document.getElementById('subtitle');
-      if (!subtitle || !typing) {
-        return;
-      }
-      var text = subtitle.getAttribute('data-typed-text');
+          <h3 lang="en"><a target="_blank" rel="noopener" href="https://ieeexplore.ieee.org/abstract/document/11643411/">Federated Generation and Fusion for Privacy-Preserving Cross-Domain Optic Disc and Cup Segmentation in IoT-Enabled Healthcare <span aria-hidden="true">↗</span></a></h3>
+          <p class="authors" lang="en"><strong>Yanhan Hu</strong>, <span>Yuxin Zhu</span>, <span>Tian-Tian Zhang</span>, <span>Zekuan Yu</span>, <span>Shiqing Zhang</span>, <span>Yanhua Chen</span>, <span>Zhi-Ri Tang</span>, <span>Zhiquan Liu</span></p>
+          <p class="summary">各医院无需共享原始眼底图像，即可通过联邦训练和图像融合，协同训练跨设备的视盘、视杯分割模型。 <a target="_blank" rel="noopener" href="https://github.com/JRHU0048/FundusGAN">代码 ↗</a></p>
+        </li>
       
-        typing(text);
+        <li>
+          <div class="row-heading paper-meta" lang="en">
+            <span>Biomedical Signal Processing and Control</span>
+            <span>2026.12.01</span>
+          </div>
+          <h3 lang="en"><a target="_blank" rel="noopener" href="https://www.sciencedirect.com/science/article/pii/S1746809426018057">Fed-FTTP: Federated fundus test-time personalization for cross-site multi-label ocular disease recognition <span aria-hidden="true">↗</span></a></h3>
+          <p class="authors" lang="en"><span>Siyu Wang</span>, <strong>Yanhan Hu</strong>, <span>Zhi-Ri Tang</span>, <span>Tian-Tian Zhang</span>, <span>Yanhua Chen</span>, <span>Di Wang</span>, <span>Xu Wang</span></p>
+          <p class="summary">利用新医院未标注的眼底图像，在测试时只更新少量模型参数，让模型适应当地数据并同时识别多种眼病。</p>
+        </li>
       
-    })(window, document);
-  </script>
+        <li>
+          <div class="row-heading paper-meta" lang="en">
+            <span>International Conference on Machine Learning</span>
+            <span>ICML 2026</span>
+          </div>
+          <h3 lang="en"><a target="_blank" rel="noopener" href="https://proceedings.mlr.press/v306/liang26k.html">AnyMod-LLVE: Low-Light Video Enhancement with Modality-Agnostic Inference <span aria-hidden="true">↗</span></a></h3>
+          <p class="authors" lang="en"><span>Hangfeng Liang</span>, <span>Yutao Hu</span>, <strong>Yanhan Hu</strong>, <span>Xiaohan Wu</span>, <span>Wenqi Shao</span>, <span>Ying Fu</span></p>
+          <p class="summary">让同一个模型在不同传感器配置下增强低光视频。即使只有 RGB 视频，模型也能从中推断缺失的辅助信息。</p>
+        </li>
+      
+    </ol>
+  </section>
 
+  <section id="experience">
+    <h2>教育与实习</h2>
+    <ul>
+      
+        <li>
+          <div class="row-heading">
+            <h3>东南大学</h3>
+            <span class="period">2026.09 – 至今</span>
+          </div>
+          <p class="role">软件学院 · 软件工程硕士（推免）</p>
+          <p>预计 2028 年 6 月毕业。</p>
+        </li>
+      
+        <li>
+          <div class="row-heading">
+            <h3>暨南大学</h3>
+            <span class="period">2022.09 – 2026.06</span>
+          </div>
+          <p class="role">人工智能本科</p>
+          <p>专业排名 3 / 167（前 1.8%），GPA 4.13 / 5.00，连续两年获国家奖学金。</p>
+        </li>
+      
+        <li>
+          <div class="row-heading">
+            <h3>广东省智能科学与技术研究院</h3>
+            <span class="period">2025.11 – 2026.04</span>
+          </div>
+          <p class="role">类脑智能算法实习生</p>
+          <p>研究如何在光照、季节和视角变化时识别同一地点。负责融合场景几何与语义信息的算法设计、训练和评测。</p>
+        </li>
+      
+    </ul>
+  </section>
 
+  <section id="open-source">
+    <h2>开源贡献</h2>
+    <ul>
+      
+        
+        <li>
+          <div class="row-heading">
+            <h3><a target="_blank" rel="noopener" href="https://github.com/redai-studio/Relax">Relax <span aria-hidden="true">↗</span></a></h3>
+            <a class="profile-pr" target="_blank" rel="noopener" href="https://github.com/redai-studio/Relax/pull/1214" aria-label="Relax PR #1214">PR #1214</a>
+          </div>
+          <p>改进多模态训练中的图像预取测试，让测试直接调用训练代码，及时发现模块导入和依赖问题。</p>
+        </li>
+      
+        
+        <li>
+          <div class="row-heading">
+            <h3><a target="_blank" rel="noopener" href="https://github.com/legeling/awesome-codex-pet">awesome-codex-pet <span aria-hidden="true">↗</span></a></h3>
+            <a class="profile-pr" target="_blank" rel="noopener" href="https://github.com/legeling/awesome-codex-pet/pull/328" aria-label="awesome-codex-pet PR #328">PR #328</a>
+          </div>
+          <p>为社区宠物库制作罗小黑桌宠，可在黑猫、黑发和白发三种形态之间切换。</p>
+        </li>
+      
+    </ul>
+  </section>
 
-
-  
-    <script  src="/js/img-lazyload.js" ></script>
-  
-
-
-
-
-  <script  src="/js/local-search.js" ></script>
-
-
-
-
-  
-<script src="/js/scrollAnimation.js"></script>
-<script src="/js/star.js"></script>
-
-
-
-<!-- 主题的启动项，将它保持在最底部 -->
-<!-- the boot of the theme, keep it at the bottom -->
-<script  src="/js/boot.js" ></script>
-
-
-  
-
-  <noscript>
-    <div class="noscript-warning">博客在允许 JavaScript 运行的环境下浏览效果更佳</div>
-  </noscript>
-<!-- hexo injector body_end start --><script src="/js/backgroundize.js"></script><!-- hexo injector body_end end --><script src="/live2dw/lib/L2Dwidget.min.js?094cbace49a39548bed64abff5988b05"></script><script>L2Dwidget.init({"pluginRootPath":"live2dw/","pluginJsPath":"lib/","pluginModelPath":"assets/","tagMode":false,"debug":false,"model":{"scale":1,"hHeadPos":0.5,"vHeadPos":0.618,"jsonPath":"/live2dw/assets/koharu.model.json"},"display":{"superSample":2,"width":200,"height":300,"position":"left","hOffset":0,"vOffset":-20},"mobile":{"show":false,"scale":0.5},"react":{"opacityDefault":1,"opacityOnHover":0.5},"log":false});</script></body>
+  <section id="awards">
+    <h2>竞赛荣誉</h2>
+    <ul>
+      
+        <li>
+          <span class="period">2025</span>
+          <span>美国大学生数学建模竞赛</span>
+          <strong>特等奖提名（Finalist，前 2%）</strong>
+        </li>
+      
+        <li>
+          <span class="period">2025</span>
+          <span>华为 ICT 大赛 · 昇腾 AI 赛道</span>
+          <strong>全国二等奖</strong>
+        </li>
+      
+        <li>
+          <span class="period">2024</span>
+          <span>睿抗机器人开发者大赛</span>
+          <strong>全国二等奖</strong>
+        </li>
+      
+    </ul>
+  </section>
+</main>
+</body>
 </html>
